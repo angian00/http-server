@@ -1,0 +1,14 @@
+{
+  "cmake.cmakePath": "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe",
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.options.statusBarVisibility": "visible",
+  "files.associations": {
+    "socket_server.h": "c",
+    "stdio.h": "c",
+    "*.old": "cpp",
+    "cassert": "cpp"
+  }
+
+}

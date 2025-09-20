@@ -1,0 +1,7 @@
+#pragma once
+
+#include "socket_server.hpp"
+
+
+void init_http_parser();
+void on_data_received(SOCKET socket, char* data, int n_data);
